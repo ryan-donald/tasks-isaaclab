@@ -55,6 +55,13 @@ The tasks also register agent configs for rsl_rl (all tasks) and for rl_games, s
 isaaclab train --rl_library rsl_rl --task Ryan-Reach-SO-ARM101-Normalized
 ```
 
+# Acknowledgements
+
+- [isaac_so_arm101](https://github.com/MuammerBay/isaac_so_arm101) (Muammer Bay / LycheeAI, Louis Le Lay) — original SO-ARM101 Isaac Lab task and robot config scaffold that this repository started from.
+- [Isaac Lab](https://github.com/isaac-sim/IsaacLab) (The Isaac Lab Project Developers) — task framework, project template, and base lift MDP / reach agent config templates.
+- [SO-ARM100](https://github.com/TheRobotStudio/SO-ARM100) (TheRobotStudio) — SO-ARM101 URDF and STL meshes.
+- [reBot-DevArm](https://github.com/Seeed-Projects/reBot-DevArm) (Seeed Studio) — reBot B601-DM URDF and STL meshes.
+
 # License
 
-BSD 3-Clause, see [LICENSE](LICENSE). The robot model and meshes keep their own license; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+BSD 3-Clause, see [LICENSE](LICENSE). Third-party code and robot models keep their own licenses; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

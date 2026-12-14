@@ -1,4 +1,5 @@
-# Copyright (c) 2024-2026, Ryan Donald
+# Copyright (c) 2022-2026, The Isaac Lab Project Developers (https://github.com/isaac-sim/IsaacLab/blob/main/CONTRIBUTORS.md).
+# Copyright (c) 2026, Ryan Donald
 # All rights reserved.
 #
 # SPDX-License-Identifier: BSD-3-Clause
