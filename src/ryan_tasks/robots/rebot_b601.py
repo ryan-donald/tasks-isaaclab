@@ -1,4 +1,4 @@
-# Copyright (c) 2024-2026, Ryan Donald
+# Copyright (c) 2026, Ryan Donald
 # All rights reserved.
 #
 # SPDX-License-Identifier: BSD-3-Clause
@@ -55,8 +55,8 @@ REBOT_B601_CFG = SO_ARM101_URDF_CFG.replace(
         # DM-J4340P: 40:1, 2e-5 kg*m^2 rotor.
         "shoulder": ImplicitActuatorCfg(
             joint_names_expr=["shoulder_.*", "elbow_flex"],
-            effort_limit_sim=27.0,
-            velocity_limit_sim=5.5,
+            joint_effort_limit=27.0,
+            joint_velocity_limit=5.5,
             stiffness=120.0,
             damping=8.0,
             armature=0.032,
@@ -64,8 +64,8 @@ REBOT_B601_CFG = SO_ARM101_URDF_CFG.replace(
         # DM-J4310: 10:1, 1.8e-5 kg*m^2 rotor.
         "wrist": ImplicitActuatorCfg(
             joint_names_expr=["wrist_.*"],
-            effort_limit_sim=7.0,
-            velocity_limit_sim=20.9,
+            joint_effort_limit=7.0,
+            joint_velocity_limit=20.9,
             stiffness=18.0,
             damping=2.0,
             armature=0.0018,
@@ -73,8 +73,8 @@ REBOT_B601_CFG = SO_ARM101_URDF_CFG.replace(
         # placeholder drive, not fitted to the real gripper.
         "gripper": ImplicitActuatorCfg(
             joint_names_expr=[JAW_JOINT],
-            effort_limit_sim=8.0,
-            velocity_limit_sim=0.08,
+            joint_effort_limit=8.0,
+            joint_velocity_limit=0.08,
             stiffness=800.0,
             damping=40.0,
             armature=0.001,
